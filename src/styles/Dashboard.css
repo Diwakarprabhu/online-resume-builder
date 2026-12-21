@@ -1,0 +1,292 @@
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f3fa;
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 40px;
+  background: linear-gradient(135deg, #f8f5ff, #eee7ff);
+}
+
+.dashboard-content h1 {
+  font-size: 28px;
+  color: #35136f;
+  margin-bottom: 10px;
+}
+
+.dashboard-content p {
+  color: #777;
+  font-size: 15px;
+}
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.create-btn {
+  background: linear-gradient(135deg, #6b35c9, #914bea);
+  color: white;
+  padding: 13px 22px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.dashboard-cards {
+  display: flex;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 25px;
+  width: 230px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-card h3 {
+  color: #777;
+  font-size: 15px;
+}
+
+.dashboard-card h2 {
+  color: #6b35c9;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.dashboard-card p {
+  font-size: 13px;
+}
+
+.recent-section {
+  margin-top: 45px;
+}
+
+.recent-section h2 {
+  color: #35136f;
+  margin-bottom: 20px;
+}
+
+.empty-resumes {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.empty-resumes h3 {
+  color: #35136f;
+}
+
+.empty-resumes p {
+  margin: 12px 0 25px;
+}
+.dashboard-content {
+  margin-left: 250px;
+  width: calc(100% - 250px);
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+/* Tablet Responsive */
+@media (max-width: 768px) {
+
+  .dashboard-layout {
+    display: block;
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .dashboard-content {
+    margin-left: 0;
+    width: 100%;
+    padding: 25px;
+    box-sizing: border-box;
+  }
+
+  .dashboard-header {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .dashboard-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+ .dashboard-content {
+  margin-left: 0;
+  width: 100%;
+  padding: 75px 15px 20px;
+  box-sizing: border-box;
+}
+
+  .dashboard-content h1 {
+    font-size: 23px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .create-btn {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 25px;
+  }
+
+  .dashboard-card {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .recent-section {
+    margin-top: 30px;
+  }
+
+  .empty-resumes {
+    padding: 25px 15px;
+  }
+}
+
+/* Dashboard Mobile Layout Fix */
+
+@media (max-width: 768px) {
+
+  .dashboard-layout {
+    width: 100%;
+    min-width: 0;
+    display: block;
+    overflow-x: hidden;
+  }
+
+  .dashboard-content {
+    margin-left: 0;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 80px 15px 25px;
+    box-sizing: border-box;
+  }
+
+  .dashboard-header,
+  .dashboard-cards,
+  .recent-section {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .dashboard-content h1 {
+    overflow-wrap: anywhere;
+  }
+
+  .create-btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .dashboard-card {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .dashboard-content {
+    padding: 80px 15px 20px;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+  .dashboard-layout {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .dashboard-content {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    padding: 80px 15px 20px;
+  }
+}
+/* Recent Resumes Grid */
+
+.recent-resume-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.recent-resume-grid .dashboard-card {
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.recent-resume-grid .dashboard-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(112, 64, 213, 0.12);
+}
+
+/* View Resume Button */
+
+.dashboard-view-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 9px 18px;
+  background: #eee7ff;
+  color: #7040d5;
+  border: 1px solid #d8c7ff;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.dashboard-view-btn:hover {
+  background: #7040d5;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .recent-resume-grid {
+    grid-template-columns: 1fr;
+  }
+}

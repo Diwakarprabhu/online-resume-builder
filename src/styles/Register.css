@@ -1,0 +1,338 @@
+/* Main Page */
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: #f4efff;
+}
+
+/* Main Container */
+
+.register-container {
+  display: flex;
+  width: 950px;
+  min-height: 650px;
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 45px rgba(50, 20, 100, 0.12);
+}
+
+/* Left Section */
+
+.register-left {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 50px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #8046e8, #35136f);
+}
+
+.register-brand {
+  position: absolute;
+  top: 35px;
+  left: 50px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.register-brand span {
+  color: #f0b5ff;
+}
+
+.register-left-content h1 {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.register-left-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.register-features {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 14px;
+}
+
+/* Right Section */
+
+.register-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 45px;
+}
+
+.register-right h2 {
+  font-size: 30px;
+  color: #281052;
+  margin-bottom: 8px;
+}
+
+.register-subtitle {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.register-right form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-right label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.register-right input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 18px;
+}
+
+.register-right input:focus {
+  border-color: #7541db;
+  box-shadow: 0 0 0 3px rgba(117, 65, 219, 0.1);
+}
+
+/* Password */
+
+.register-password-wrapper {
+  position: relative;
+}
+
+.register-password-wrapper input {
+  padding-right: 65px;
+}
+
+.register-password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  border: none;
+  background: transparent;
+  color: #7040d5;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Register Button */
+
+.register-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #8046e8, #5924bd);
+  color: white;
+  font-size: 16px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(112, 64, 213, 0.3);
+}
+
+/* Messages */
+
+.error-message {
+  color: #e53935;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.success-message {
+  color: #168548;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+/* Login Link */
+
+.login-text {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-top: 25px;
+}
+
+.login-text a {
+  color: #7040d5;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Success Popup */
+
+.success-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.success-popup {
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  text-align: center;
+  width: 350px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.success-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #e4f8eb;
+  color: #168548;
+  font-size: 32px;
+  margin: 0 auto 15px;
+}
+
+.success-popup h2 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.success-popup p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.success-popup button {
+  padding: 10px 30px;
+  border: none;
+  border-radius: 7px;
+  background: #7040d5;
+  color: white;
+  cursor: pointer;
+}
+.create-account{
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  letter-spacing: -1px;
+
+  background: linear-gradient(
+    100deg,
+    #281052 0%,
+    #7040d5 45%,
+    #ec4899 100%
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  position: relative;
+  width: fit-content;
+}
+.create-account::after {
+  content: "";
+  display: block;
+  width: 55px;
+  height: 4px;
+  margin-top: 7px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #7040d5, #ec4899);
+}
+/* Tablet Responsive */
+
+@media (max-width: 768px) {
+  .register-container {
+    width: 100%;
+    max-width: 500px;
+    flex-direction: column;
+  }
+
+  .register-left {
+    min-height: 280px;
+    padding: 40px 30px;
+  }
+
+  .register-brand {
+    top: 20px;
+    left: 30px;
+  }
+
+  .register-left-content h1 {
+    font-size: 28px;
+  }
+
+  .register-right {
+    padding: 35px 30px;
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+  .register-page {
+    padding: 20px 12px;
+  }
+
+  .register-container {
+    border-radius: 12px;
+  }
+
+  .register-left {
+    min-height: 250px;
+    padding: 35px 25px;
+  }
+
+  .register-brand {
+    left: 25px;
+    top: 18px;
+    font-size: 20px;
+  }
+
+  .register-left-content h1 {
+    font-size: 25px;
+  }
+
+  .register-left-content p {
+    font-size: 14px;
+  }
+
+  .register-features {
+    font-size: 12px;
+    gap: 10px;
+  }
+
+  .register-right {
+    padding: 30px 22px;
+  }
+
+  .register-right h2 {
+    font-size: 26px;
+  }
+}
