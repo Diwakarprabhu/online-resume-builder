@@ -1,0 +1,70 @@
+/* Top Action Buttons */
+
+.view-resume-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* Back Button */
+
+.back-resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: white;
+  color: #7040d5;
+  border: 1px solid #7040d5;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.back-resume-btn:hover {
+  background: #7040d5;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(112, 64, 213, 0.2);
+}
+
+/* Download PDF Button */
+
+.download-pdf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  background: linear-gradient(135deg, #7040d5, #8958eb);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.download-pdf-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(112, 64, 213, 0.3);
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .view-resume-actions {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .back-resume-btn,
+  .download-pdf-btn {
+    justify-content: center;
+    flex: 1;
+    padding: 11px 12px;
+  }
+}
