@@ -327,7 +327,7 @@ function CreateResume() {
       };
 
       const response = await fetch(
-        "http://localhost:5000/api/resumes",
+        "https://online-resume-builder-backend.onrender.com/api/resumes",
         {
           method: "POST",
           headers: {
@@ -362,7 +362,7 @@ function CreateResume() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "http://localhost:5000/api/profile",
+          "https://online-resume-builder-backend.onrender.com/api/profile",
           {
             headers: {
               Authorization: `Bearer ${token}`,

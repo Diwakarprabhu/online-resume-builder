@@ -14,7 +14,7 @@ function Dashboard() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "http://localhost:5000/api/resumes",
+          "https://online-resume-builder-backend.onrender.com/api/resumes",
           {
             method: "GET",
             headers: {

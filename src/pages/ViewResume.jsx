@@ -21,7 +21,7 @@ function ViewResume() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          `http://localhost:5000/api/resumes/${id}`,
+          `https://online-resume-builder-backend.onrender.com/api/resumes/${id}`,
           {
             headers: {
               Authorization: `Bearer ${token}`,

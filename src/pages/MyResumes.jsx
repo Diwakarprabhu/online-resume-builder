@@ -14,7 +14,7 @@ function MyResumes() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/resumes",
+        "https://online-resume-builder-backend.onrender.com/api/resumes",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -51,7 +51,7 @@ function MyResumes() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        `http://localhost:5000/api/resumes/${id}`,
+        `https://online-resume-builder-backend.onrender.com/api/resumes/${id}`,
         {
           method: "DELETE",
           headers: {

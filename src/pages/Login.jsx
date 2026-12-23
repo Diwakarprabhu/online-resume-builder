@@ -48,7 +48,7 @@ function Login() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/login",
+        "https://online-resume-builder-backend.onrender.com/api/login",
         {
           method: "POST",
           headers: {

@@ -27,7 +27,7 @@ function ResetPassword() {
       setLoading(true);
 
       const response = await fetch(
-        `http://localhost:5000/api/reset-password/${token}`,
+        `https://online-resume-builder-backend.onrender.com/api/reset-password/${token}`,
         {
           method: "PUT",
           headers: {

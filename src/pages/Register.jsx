@@ -63,7 +63,7 @@ function Register() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/register",
+        "https://online-resume-builder-backend.onrender.com/api/register",
         {
           method: "POST",
           headers: {

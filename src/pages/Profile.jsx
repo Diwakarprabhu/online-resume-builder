@@ -27,7 +27,7 @@ function Profile() {
       try {
         const token = localStorage.getItem("token");
 
-        const response = await fetch("http://localhost:5000/api/profile", {
+        const response = await fetch("https://online-resume-builder-backend.onrender.com/api/profile", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -85,7 +85,7 @@ function Profile() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "http://localhost:5000/api/profile/photo",
+          "https://online-resume-builder-backend.onrender.com/api/profile/photo",
           {
             method: "PUT",
             headers: {
@@ -120,7 +120,7 @@ function Profile() {
     try {
       const token = localStorage.getItem("token");
 
-      const response = await fetch("http://localhost:5000/api/profile", {
+      const response = await fetch("https://online-resume-builder-backend.onrender.com/api/profile", {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
@@ -202,7 +202,7 @@ function Profile() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/change-password",
+        "https://online-resume-builder-backend.onrender.com/api/change-password",
         {
           method: "PUT",
           headers: {
